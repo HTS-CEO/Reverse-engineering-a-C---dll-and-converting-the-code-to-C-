@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = AESVersion5Demo
+build_property.ProjectDir = /Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

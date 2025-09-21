@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyTitle>Contest Submission - AES Version 5 Reverse Engineering</AssemblyTitle>
+    <AssemblyDescription>Successful reverse engineering of C++ DLL Version 5 AES - Real key/IV implementation for .NET 4.7.2</AssemblyDescription>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyCompany>Contest Submission</AssemblyCompany>
+    <AssemblyProduct>AES Version 5 Reverse Engineering Solution</AssemblyProduct>
+    <AssemblyCopyright>Contest Submission - Reverse Engineering Achievement</AssemblyCopyright>
+  </PropertyGroup>
+
+</Project>

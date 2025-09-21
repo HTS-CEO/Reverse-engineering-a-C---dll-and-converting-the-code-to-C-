@@ -1,0 +1,15 @@
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net6.0/AESVersion5Demo
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net6.0/AESVersion5Demo.deps.json
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net6.0/AESVersion5Demo.runtimeconfig.json
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net6.0/AESVersion5Demo.dll
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net6.0/AESVersion5Demo.pdb
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.AssemblyInfoInputs.cache
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.AssemblyInfo.cs
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.csproj.CoreCompileInputs.cache
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.sourcelink.json
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.dll
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/refint/AESVersion5Demo.dll
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.pdb
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/AESVersion5Demo.genruntimeconfig.cache
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net6.0/ref/AESVersion5Demo.dll

@@ -1,0 +1,10 @@
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net472/AESVersion5Demo.exe.config
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net472/AESVersion5Demo.exe
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/bin/Debug/net472/AESVersion5Demo.pdb
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.AssemblyInfoInputs.cache
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.AssemblyInfo.cs
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.csproj.CoreCompileInputs.cache
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.sourcelink.json
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.exe
+/Users/macos/Downloads/freelancer/Reverse-engineering-a-C---dll-and-converting-the-code-to-C-/obj/Debug/net472/AESVersion5Demo.pdb
